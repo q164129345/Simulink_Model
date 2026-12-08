@@ -2,7 +2,7 @@
 ## Makefile generated for component 'lowpass_filter'. 
 ## 
 ## Makefile     : lowpass_filter.mk
-## Generated on : Tue Dec 08 14:14:17 2026
+## Generated on : Tue Dec 08 14:12:52 2026
 ## Final product: $(RELATIVE_PATH_TO_ANCHOR)/lowpass_filter.exe
 ## Product type : executable
 ## 
@@ -22,7 +22,7 @@ MAKEFILE                  = lowpass_filter.mk
 MATLAB_ROOT               = D:/Program Files/MATLAB/R2023a
 MATLAB_BIN                = D:/Program Files/MATLAB/R2023a/bin
 MATLAB_ARCH_BIN           = $(MATLAB_BIN)/win64
-START_DIR                 = D:/Coding/Simulink_Model
+START_DIR                 = D:/Matlab_workspace
 SOLVER                    = 
 SOLVER_OBJ                = 
 CLASSIC_INTERFACE         = 0
@@ -136,7 +136,7 @@ BUILD_TYPE = "Top-Level Standalone Executable"
 ## INCLUDE PATHS
 ###########################################################################
 
-INCLUDES_BUILDINFO = -I$(START_DIR) -I$(START_DIR)/lowpass_filter_ert_rtw -I$(START_DIR)/lowpass_filter -I$(MATLAB_ROOT)/extern/include -I$(MATLAB_ROOT)/simulink/include -I$(MATLAB_ROOT)/rtw/c/src -I$(MATLAB_ROOT)/rtw/c/src/ext_mode/common -I$(MATLAB_ROOT)/rtw/c/ert
+INCLUDES_BUILDINFO = -I$(START_DIR) -I$(START_DIR)/lowpass_filter_ert_rtw -ID:/Coding/Simulink_Model/lowpass_filter -I$(MATLAB_ROOT)/extern/include -I$(MATLAB_ROOT)/simulink/include -I$(MATLAB_ROOT)/rtw/c/src -I$(MATLAB_ROOT)/rtw/c/src/ext_mode/common -I$(MATLAB_ROOT)/rtw/c/ert
 
 INCLUDES = $(INCLUDES_BUILDINFO)
 

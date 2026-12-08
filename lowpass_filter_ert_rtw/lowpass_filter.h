@@ -3,9 +3,9 @@
  *
  * Code generated for Simulink model 'lowpass_filter'.
  *
- * Model version                  : 1.49
+ * Model version                  : 1.52
  * Simulink Coder version         : 9.9 (R2023a) 19-Nov-2022
- * C/C++ source code generated on : Tue Dec  8 14:14:14 2026
+ * C/C++ source code generated on : Tue Dec  8 16:10:10 2026
  *
  * Target selection: ert.tlc
  * Embedded hardware selection: ARM Compatible->ARM Cortex-M
@@ -30,6 +30,7 @@ typedef struct {
   float Tau;
   float Alpha;
   float Last_Output;
+  uint8_t Inited;
 } lowpass_filter_struct;
 
 #endif
