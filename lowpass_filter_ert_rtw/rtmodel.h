@@ -3,9 +3,9 @@
  *
  * Code generated for Simulink model 'lowpass_filter'.
  *
- * Model version                  : 1.52
+ * Model version                  : 1.55
  * Simulink Coder version         : 9.9 (R2023a) 19-Nov-2022
- * C/C++ source code generated on : Tue Dec  8 16:10:10 2026
+ * C/C++ source code generated on : Tue Dec  8 16:56:34 2026
  *
  * Target selection: ert.tlc
  * Embedded hardware selection: ARM Compatible->ARM Cortex-M
